@@ -1,0 +1,92 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "poedagar-editorial",
+      "settings": {
+        "intro": "<p>Eleva tu outfit con un reloj que acompañe tu estilo. Compara las características de cada Poedagar y elige con información clara sobre medidas, materiales, funciones y cuidado.</p>",
+        "cta_label": "Consultar compra mayorista",
+        "cta_url": "https://wa.me/573146961737?text=Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20la%20compra%20mayorista%20de%20POEDAGAR"
+      },
+      "blocks": {
+        "content_0": {
+          "type": "content",
+          "settings": {
+            "heading": "Un reloj para tu forma de vestir",
+            "body": "<p>Para un look discreto, compara esferas sencillas y colores fáciles de combinar. Si quieres que el reloj sea protagonista, explora contrastes, acabados dorados o bicolores y cajas con mayor presencia. Elige el tamaño según tu muñeca y comodidad, no solo por la fotografía.</p><p>Para oficina, salidas o regalos, piensa en cómo se usará. Una correa, un acabado y una proporción adecuados pueden completar el conjunto. <strong>Nacida para marcar el estilo</strong> expresa la personalidad de la propuesta; la mejor elección se ajusta a tu gusto y necesidades.</p>"
+          }
+        },
+        "content_1": {
+          "type": "content",
+          "settings": {
+            "heading": "Qué revisar para evaluar calidad",
+            "body": "<ul><li><strong>Caja y correa:</strong> material declarado, medidas y ajuste.</li><li><strong>Cierre:</strong> tipo y facilidad de uso.</li><li><strong>Esfera:</strong> legibilidad de agujas y marcadores.</li><li><strong>Funciones:</strong> calendario u otras prestaciones indicadas para la referencia.</li><li><strong>Respaldo:</strong> garantía y atención del pedido.</li></ul><p>La calidad se evalúa con características verificables y experiencia de uso. Para conocer una prueba o certificación, solicita el soporte específico del modelo; una descripción general de marca no acredita ensayos técnicos.</p>"
+          }
+        },
+        "content_2": {
+          "type": "content",
+          "settings": {
+            "heading": "Resistencia al agua: revisa cada referencia",
+            "body": "<p>La resistencia al agua depende del modelo y las instrucciones del fabricante. No todos los relojes admiten los mismos usos. Una indicación de resistencia no significa automáticamente que puedas nadar, ducharte o sumergir el reloj.</p><p>Consulta la clasificación y las instrucciones de tu referencia antes de exponerla al agua. Evita accionar corona o botones mientras está mojado. Si la ficha no especifica un uso, pide confirmación.</p>"
+          }
+        },
+        "content_3": {
+          "type": "content",
+          "settings": {
+            "heading": "Cuida el reloj y conserva tu información de compra",
+            "body": "<p>Limpia el reloj según su material e instrucciones, evita golpes y productos químicos, y guárdalo protegido. Para ajustes, pila o revisión de funcionamiento, consulta un servicio adecuado para el modelo.</p><p>Conserva comprobante, referencia y condiciones de garantía. Ante una falla, describe lo ocurrido y contacta el canal de atención antes de intervenir el reloj.</p>"
+          }
+        },
+        "content_4": {
+          "type": "content",
+          "settings": {
+            "heading": "Cómo elegir entre diseños en tendencia",
+            "body": "<p>Usa las tendencias como inspiración: colores, acabados y maneras de combinar accesorios pueden ayudarte a descubrir un estilo. La popularidad de una publicación no demuestra calidad técnica ni garantiza que un modelo sea el más vendido.</p><p>Compara diseño, ficha y presupuesto. Para un negocio, observa consultas y ventas propias por referencia antes de aumentar inventario. <strong>Poedagar. Tu tiempo. Tu estilo.</strong></p>"
+          }
+        },
+        "faq_0": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Todos los Poedagar resisten el agua de la misma manera?",
+            "answer": "<p>No. La clasificación y los usos permitidos dependen de la referencia. Revisa ficha e instrucciones antes de mojar o sumergir el reloj.</p>"
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Cómo elijo un reloj para regalar?",
+            "answer": "<p>Compara tamaño de muñeca, colores, estilo y funciones necesarias. Confirma disponibilidad y condiciones de cambio antes de comprar.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Cuál es la garantía?",
+            "answer": "<p>Consulta las condiciones publicadas y confirmadas para tu pedido: duración, cobertura, exclusiones y atención. Conserva el comprobante.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_0",
+        "content_1",
+        "content_2",
+        "content_3",
+        "content_4",
+        "faq_0",
+        "faq_1",
+        "faq_2"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

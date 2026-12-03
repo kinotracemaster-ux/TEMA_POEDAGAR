@@ -556,7 +556,7 @@
                 flex-shrink: 0;
               }
             </style>
-            <a href="https://api.whatsapp.com/send?phone={{ settings.whatsapp_number | escape }}&text=Hola,%20estoy%20interesado%20en%20comprar%20el%20producto:%20*{{ product.title | url_param_escape }}*" target="_blank" class="button button--secondary kino-btn-whatsapp">
+            <a href="https://api.whatsapp.com/send?phone={{ settings.whatsapp_number | escape }}&text=Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20de:%20*{{ product.title | url_param_escape }}*" target="_blank" class="button button--secondary kino-btn-whatsapp">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.47 2 1.956 6.514 1.956 12.075c0 1.98.544 3.865 1.547 5.518L2 22l4.57-1.505c1.58.932 3.398 1.455 5.461 1.455 5.56 0 10.075-4.514 10.075-10.075S17.591 2 12.031 2zm0 18.067c-1.636 0-3.18-.43-4.536-1.226l-.325-.192L4.53 19.51l.88-2.585-.213-.343c-.886-1.423-1.353-3.102-1.353-4.841 0-4.636 3.77-8.406 8.407-8.407 4.634 0 8.404 3.77 8.404 8.406s-3.77 8.406-8.404 8.406zM16.48 14.28c-.283-.141-1.67-.822-1.928-.916-.258-.094-.445-.141-.634.141-.188.283-.728.916-.893 1.104-.164.188-.33.212-.613.07a8.47 8.47 0 0 1-2.485-1.53c-.961-.91-1.611-2.035-1.799-2.366-.188-.33-.02-.509.122-.649.127-.126.283-.33.425-.494.141-.164.188-.283.283-.47.094-.188.047-.353-.024-.494-.07-.141-.634-1.53-.865-2.095-.226-.549-.456-.475-.634-.484l-.54-.009c-.188 0-.494.07-.753.353-.258.283-.988.966-.988 2.355 0 1.39 1.012 2.73 1.153 2.919.141.188 1.99 3.037 4.82 4.257 2.052.88 2.83.75 3.332.63.666-.16 1.67-.68 1.905-1.341.235-.66.235-1.225.164-1.341-.07-.117-.258-.188-.54-.329z"/></svg>
               {{ 'product.general.whatsapp_buy' | t }}
             </a>
@@ -598,15 +598,10 @@
 
   <!-- POEDAGAR TRUST & SHIPPING BLOCK -->
   {%- if section.settings.show_trust_shipping_block -%}
-  <div class="poedagar-trust-block" style="margin-top: 25px; padding: 20px; border: 1px solid var(--border-color, #e5e5e5); border-radius: 4px; text-align: left; background-color: var(--cream, #fcfbf9);">
-    <div style="display: flex; align-items: center; margin-bottom: 12px;">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-right: 12px; flex-shrink: 0; color: var(--gold, #cfa85c);"><path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-      <span style="font-size: 14px; font-weight: 600; font-family: var(--heading-font-family, 'Playfair Display', serif);">{{ 'product.general.intl_warranty' | t }}</span>
-    </div>
-    <div style="display: flex; align-items: center;">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-right: 12px; flex-shrink: 0; color: var(--dark, #1a1a1a);"><path stroke-linecap="round" stroke-linejoin="round" d="M3.322 17.584l6.095 3.385a3 3 0 002.835-.027l6.096-3.358A3 3 0 0021 15.029V8.974c0-1.082-.587-2.073-1.552-2.58l-6.095-3.385a3 3 0 00-2.835.027l-6.096 3.358A3 3 0 003 8.972v6.056c0 1.082.587 2.073 1.552 2.58z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M3 8.5l9 5 9-5M12 13.5v9"></path></svg>
-      <span style="font-size: 13px; font-family: var(--text-font-family, 'Inter', sans-serif); color: var(--text-color, #555);">{{ 'product.general.intl_shipping' | t }}</span>
-    </div>
+  <div class="poedagar-trust-block" style="margin-top: 20px; padding: 16px 18px; border: 1px solid var(--border-color, #e5e5e5); border-radius: 4px; text-align: left; background-color: var(--cream, #fcfbf9);">
+    <p style="margin: 0 0 8px; font-size: 14px; font-weight: 600;">{{ 'product.general.cash_on_delivery' | t }}</p>
+    <p style="margin: 0 0 6px; font-size: 13px; line-height: 1.45;">{{ 'product.general.cod_deposit' | t }}</p>
+    <p style="margin: 0; font-size: 13px; line-height: 1.45;">{{ 'product.general.cod_pay_rest' | t }}</p>
   </div>
   {%- endif -%}
   <!-- END POEDAGAR TRUST BLOCK -->

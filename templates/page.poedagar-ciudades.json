@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "poedagar-editorial",
+      "settings": {
+        "intro": "<p>Encuentra relojes Poedagar para comprar o surtir tu negocio con atención de Poedagar Colombia Oficial desde Medellín y Bogotá. Revisa el catálogo y confirma la modalidad de atención que necesitas.</p>",
+        "cta_label": "Consultar compra mayorista",
+        "cta_url": "https://wa.me/573146961737?text=Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20la%20compra%20mayorista%20de%20POEDAGAR"
+      },
+      "blocks": {
+        "content_0": {
+          "type": "content",
+          "settings": {
+            "heading": "Consulta tu compra en Medellín",
+            "body": "<p>Si estás en Medellín y buscas un reloj para uso diario, regalo o negocio, prepara la referencia y el color que te interesan. El catálogo permite comparar diseños antes de consultar existencias.</p><p>Para atención presencial, solicita primero dirección, horario y disponibilidad del modelo. Para un pedido mayorista, comparte cantidades y presupuesto; así podrás evaluar un surtido acorde con tu canal de venta.</p>"
+          }
+        },
+        "content_1": {
+          "type": "content",
+          "settings": {
+            "heading": "Consulta tu compra en Bogotá",
+            "body": "<p>Si estás en Bogotá, indica si necesitas un reloj individual o abastecimiento para tu negocio. Confirma con el equipo cómo recibir tu compra y qué referencias están disponibles para la modalidad elegida.</p><p>No des por hecho que todas las variantes del catálogo están disponibles en cada sede. Verificar existencias antes de desplazarte o cerrar una venta evita cambios de última hora.</p>"
+          }
+        },
+        "content_2": {
+          "type": "content",
+          "settings": {
+            "heading": "Pedidos para otras ciudades de Colombia",
+            "body": "<p>Puedes consultar envíos nacionales. Comparte municipio, departamento y los datos necesarios para cotizar la entrega. El costo y el plazo se confirman según destino, disponibilidad y condiciones del pedido.</p><p>Antes de pagar, revisa el valor total y los pasos de seguimiento. Si compras para revender, incorpora el transporte a tus costos y comunica a tu cliente una fecha que puedas cumplir.</p>"
+          }
+        },
+        "content_3": {
+          "type": "content",
+          "settings": {
+            "heading": "Prepara una consulta que podamos resolver",
+            "body": "<ul><li><strong>Compra personal:</strong> referencia, color, tamaño deseado y ciudad.</li><li><strong>Compra mayorista:</strong> negocio, canal de venta, cantidades y presupuesto.</li><li><strong>Posventa:</strong> número de pedido, referencia y descripción de la consulta.</li></ul><p>Para elegir por estilo, compara el diámetro de caja y el acabado con otros accesorios que uses. Para inventario, combina lo que tus clientes piden con el costo y la disponibilidad de reposición.</p><p>Consulta los datos de atención vigentes en los canales de esta tienda. Confirma cada visita y evita usar direcciones o números de publicaciones antiguas.</p>"
+          }
+        },
+        "faq_0": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Puedo visitar una sede sin confirmar disponibilidad?",
+            "answer": "<p>Confirma antes dirección, horario, modalidad de atención y referencia con el equipo de la tienda.</p>"
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿El catálogo es igual al inventario de cada sede?",
+            "answer": "<p>La disponibilidad por sede y variante puede cambiar. Solicita confirmación del modelo y color antes de desplazarte.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Cuánto tarda el envío?",
+            "answer": "<p>Depende del destino, disponibilidad y condiciones de despacho. Consulta el plazo confirmado para tu pedido antes de pagar.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_0",
+        "content_1",
+        "content_2",
+        "content_3",
+        "faq_0",
+        "faq_1",
+        "faq_2"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

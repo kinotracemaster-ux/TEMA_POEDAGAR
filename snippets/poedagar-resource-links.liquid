@@ -1,0 +1,16 @@
+{%- assign resource_handles = 'emprender-con-relojes-poedagar,relojes-poedagar-al-por-mayor,distribuidor-oficial-poedagar-colombia,poedagar-medellin-bogota,guia-relojes-poedagar-calidad-estilo' | split: ',' -%}
+{%- capture resource_links -%}
+  {%- for resource_handle in resource_handles -%}
+    {%- assign resource_page = pages[resource_handle] -%}
+    {%- if resource_page != blank and resource_page.url != page.url -%}
+      <li><a href="{{ resource_page.url }}">{{ resource_page.title | escape }}</a></li>
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if resource_links != blank -%}
+<nav class="poedagar-resources container" aria-label="Guías de compra y emprendimiento">
+  <h2 class="heading h3">Conoce Poedagar y haz crecer tu negocio</h2>
+  <ul>{{ resource_links }}</ul>
+</nav>
+<style>.poedagar-resources{padding-top:24px;padding-bottom:24px}.poedagar-resources ul{display:flex;flex-wrap:wrap;gap:12px 28px;list-style:none;margin:0;padding:0}.poedagar-resources a{text-decoration:underline;text-underline-offset:4px}</style>
+{%- endif -%}
