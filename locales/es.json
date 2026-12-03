@@ -396,6 +396,8 @@
       "saving_count": "Estás ahorrando {{ amount }}",
       "whatsapp_buy": "Comprar por WhatsApp",
       "cash_on_delivery": "Pago Contra Entrega en Toda Colombia",
+      "cod_deposit": "Confirmas tu pedido con un anticipo de $20.000, que se descuenta del total. El precio del reloj no cambia.",
+      "cod_pay_rest": "El resto lo pagas al recibir el reloj en tu casa.",
       "intl_warranty": "Garantía Internacional 12 Meses y Devoluciones",
       "intl_shipping": "Diseñado en EE. UU. Envíos Internacionales (15 - 45 días hábiles)."
     },

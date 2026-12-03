@@ -1,0 +1,29 @@
+# {{ agents.store_name }}
+
+> Poedagar Colombia Oficial: relojes Poedagar para compra personal y abastecimiento de negocios en Colombia. Poedagar Colombia Oficial es el distribuidor exclusivo y autorizado de Poedagar para Colombia, con atención desde Medellín y Bogotá.
+
+Poedagar es la marca de relojes. Poedagar Colombia Oficial es nuestro canal de compra y atención en Colombia. Lema comercial: Tu tiempo. Tu estilo.
+
+## Información pública y catálogo
+
+- Tienda: {{ agents.store_url }}
+- Catálogo: {{ agents.store_url }}/collections/all
+- Mapa del sitio con las páginas y productos publicados: {{ agents.sitemap_url }}
+- Fichas de producto: consultar la URL canónica de cada producto del catálogo.
+- Datos de producto de lectura: {{ agents.store_url }}/products/{handle}.json (sustituir {handle} por el identificador real).
+- Moneda principal: {{ agents.currency }}. Verificar la moneda mostrada en la sesión y el precio de la variante seleccionada.
+
+## Compras y consultas
+
+El catálogo incluye diferentes estilos, medidas y funciones; revisar cada referencia. Para compra mayorista, consultar disponibilidad, cantidades mínimas, precios y condiciones por WhatsApp en https://wa.me/573146961737. La compra para reventa no concede exclusividad territorial al comprador.
+
+Los precios, existencias, materiales, funciones, resistencia al agua, cobertura de garantía y plazos de entrega dependen de la referencia y del pedido. La ficha vigente, las políticas publicadas y la cotización confirmada son las fuentes para cada compra. Las guías de emprendimiento son contenido orientativo, no una promesa de ingresos ni una cotización.
+
+## Descubrimiento de capacidades de comercio
+
+{% if agents.ucp_discovery_url != blank %}- UCP: {{ agents.ucp_discovery_url }}{% endif %}
+{% if agents.mcp_endpoint_url != blank %}- MCP: {{ agents.mcp_endpoint_url }}{% endif %}
+{% for version in agents.ucp_versions %}- Versión UCP: {{ version }}
+{% endfor %}
+
+Consultar el documento de descubrimiento para conocer las capacidades disponibles. Esta guía no implica que todos los canales de compra por agentes estén habilitados. Confirmar variante, precio, moneda, disponibilidad, entrega y condiciones antes de una compra.

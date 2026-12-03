@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "poedagar-editorial",
+      "settings": {
+        "intro": "<p>Poedagar Colombia Oficial es el distribuidor exclusivo y autorizado de Poedagar en Colombia. Poedagar Colombia Oficial es el canal para conocer referencias y consultar compras personales o para negocio.</p>",
+        "cta_label": "Consultar compra mayorista",
+        "cta_url": "https://wa.me/573146961737?text=Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20la%20compra%20mayorista%20de%20POEDAGAR"
+      },
+      "blocks": {
+        "content_0": {
+          "type": "content",
+          "settings": {
+            "heading": "Nuestro canal oficial en Colombia",
+            "body": "<p><strong>Poedagar Colombia Oficial</strong> es nuestro canal de compra y atención de la marca en Colombia. Somos distribuidores exclusivos y autorizados para el territorio colombiano.</p><p>La propuesta de Poedagar combina diseño y variedad de estilos. Aquí puedes comparar referencias y elegir un reloj según su tamaño, acabado, funciones y precio publicado. Para surtir tu negocio, consulta directamente por WhatsApp.</p>"
+          }
+        },
+        "content_1": {
+          "type": "content",
+          "settings": {
+            "heading": "Qué significa distribución exclusiva para Colombia",
+            "body": "<p>La distribución exclusiva y autorizada identifica el rol comercial de nuestro canal oficial para la marca en Colombia. No significa que cada comprador mayorista obtenga exclusividad en su ciudad, ni que cualquier perfil que use el logo sea un canal autorizado.</p><p>Si necesitas presentar la marca a un aliado o solicitar autorización comercial, comunícate con el equipo. Para una relación de distribución, acuerda por escrito el alcance, las condiciones y el uso de materiales de marca.</p>"
+          }
+        },
+        "content_2": {
+          "type": "content",
+          "settings": {
+            "heading": "Cómo verificar tu compra",
+            "body": "<ol><li>Accede al catálogo desde este sitio y compara la referencia exacta.</li><li>Revisa que el color y las características correspondan al reloj solicitado.</li><li>Confirma la identidad del vendedor y los canales de pago antes de transferir.</li><li>Solicita las condiciones de entrega y garantía.</li><li>Conserva la confirmación del pedido y el comprobante.</li></ol><p>Un logotipo o una fotografía compartida no bastan para verificar la procedencia de una oferta. Cuando tengas dudas, consulta el canal de atención de la tienda.</p>"
+          }
+        },
+        "content_3": {
+          "type": "content",
+          "settings": {
+            "heading": "Para clientes y para negocios",
+            "body": "<p>Si buscas un reloj para ti o para regalar, explora el catálogo y compara sus fichas. Si quieres surtir una relojería, emprender o ampliar una tienda de accesorios, solicita información mayorista con referencias y cantidades.</p><p>Atendemos desde Medellín y Bogotá. Confirma datos y modalidad de atención antes de desplazarte. Para envíos a otras ciudades, consulta cobertura y condiciones del pedido.</p><p><strong>Poedagar. Tu tiempo. Tu estilo.</strong> Una elección de diseño para acompañarte y una propuesta de producto para construir tu negocio.</p>"
+          }
+        },
+        "faq_0": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Quién distribuye oficialmente Poedagar en Colombia?",
+            "answer": "<p>Poedagar Colombia Oficial es el distribuidor exclusivo y autorizado de Poedagar para Colombia.</p>"
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Cómo comprar Poedagar al por mayor?",
+            "answer": "<p>Escríbenos al WhatsApp +57 314 696 1737. Indica tu ciudad, referencias y cantidades para consultar disponibilidad y condiciones mayoristas.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Cómo consulto una alianza comercial?",
+            "answer": "<p>Usa el canal mayorista de la tienda e indica ciudad, tipo de negocio, canal de venta y necesidad de abastecimiento. Solicita por escrito las condiciones de cualquier autorización comercial.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_0",
+        "content_1",
+        "content_2",
+        "content_3",
+        "faq_0",
+        "faq_1",
+        "faq_2"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

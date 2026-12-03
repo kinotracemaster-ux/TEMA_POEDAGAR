@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "poedagar-editorial",
+      "settings": {
+        "intro": "<p>Convierte tu interés por la relojería en un proyecto de negocio. Con Poedagar puedes construir una oferta para diferentes estilos y consultar abastecimiento con Poedagar Colombia Oficial, distribuidor exclusivo y autorizado para Colombia.</p>",
+        "cta_label": "Consultar compra mayorista",
+        "cta_url": "https://wa.me/573146961737?text=Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20la%20compra%20mayorista%20de%20POEDAGAR"
+      },
+      "blocks": {
+        "content_0": {
+          "type": "content",
+          "settings": {
+            "heading": "Una oportunidad para construir tu negocio",
+            "body": "<p>Un reloj puede completar un outfit, acompañar la jornada de trabajo o convertirse en un regalo. Esa variedad de usos permite crear propuestas para públicos distintos. Empieza definiendo a quién quieres vender: compradores de regalos, personas que buscan un accesorio de uso diario o clientes que prefieren diseños clásicos y modernos.</p><p>Poedagar reúne referencias para hombre y mujer con diferentes colores, tamaños y funciones. Tu selección debe responder a tus clientes y al presupuesto disponible. Conocer y explicar bien tu surtido ayuda a orientar cada compra.</p>"
+          }
+        },
+        "content_1": {
+          "type": "content",
+          "settings": {
+            "heading": "Cómo empezar, paso a paso",
+            "body": "<ol><li><strong>Define tu cliente y tu canal.</strong> Decide si venderás por redes sociales, WhatsApp, tienda física o comercio electrónico.</li><li><strong>Solicita el catálogo mayorista.</strong> Confirma referencias, colores, existencias, pedido mínimo y pago.</li><li><strong>Calcula el costo completo.</strong> Incluye compra, transporte, empaque, comisiones, publicidad y posventa.</li><li><strong>Selecciona un surtido inicial.</strong> Combina modelos que puedas explicar y mostrar con fotografías fieles.</li><li><strong>Publica información precisa.</strong> Indica referencia, medidas, funciones y condiciones de entrega.</li><li><strong>Mide y repón.</strong> Registra consultas, ventas y rentabilidad por referencia antes de ampliar inventario.</li></ol>"
+          }
+        },
+        "content_2": {
+          "type": "content",
+          "settings": {
+            "heading": "Calcula tu margen antes de vender",
+            "body": "<p>La diferencia entre precio de venta y precio de compra no es toda la utilidad. Para estimar la contribución por unidad, resta al ingreso recibido el costo del reloj y los costos variables de esa venta. Después considera los gastos fijos.</p><p><strong>Ejemplo ilustrativo:</strong> si vendes a $120.000 COP, la compra cuesta $70.000 y los demás costos variables suman $20.000, quedan $30.000 antes de gastos fijos e impuestos. Son cifras educativas, no una cotización de Poedagar ni una promesa de ingresos.</p>"
+          }
+        },
+        "content_3": {
+          "type": "content",
+          "settings": {
+            "heading": "Presenta una marca con identidad",
+            "body": "<p><strong>Tu tiempo. Tu estilo.</strong> Explica cómo el reloj acompaña una ocasión: un accesorio discreto para oficina, una pieza protagonista para una salida o un regalo según la personalidad de quien lo recibe. Conserva el color y las proporciones reales en fotos y videos.</p><p>Construye oportunidades de venta con una oferta clara y atención constante. La demanda, los costos y tu gestión determinan los resultados; comprar inventario no garantiza ingresos.</p>"
+          }
+        },
+        "faq_0": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Cuánto necesito para empezar?",
+            "answer": "<p>El presupuesto depende del surtido, las cantidades y tus costos de operación. Solicita el mínimo de compra y la cotización vigentes antes de invertir.</p>"
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Puedo emprender desde Medellín, Bogotá u otra ciudad?",
+            "answer": "<p>Puedes consultar abastecimiento para tu negocio en Colombia. Confirma cobertura, costo y plazo de envío con el equipo comercial.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito un local para vender relojes?",
+            "answer": "<p>Puedes planear ventas digitales o desde un local. Cada opción tiene tareas y costos de fotografía, atención, entrega, inventario y posventa.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_0",
+        "content_1",
+        "content_2",
+        "content_3",
+        "faq_0",
+        "faq_1",
+        "faq_2"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
