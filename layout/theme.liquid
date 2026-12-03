@@ -19,18 +19,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, height=device-height, minimum-scale=1.0, maximum-scale=5.0">
     <meta name="theme-color" content="{{ settings.accent_color }}">
 
+    {%- capture editorial_title -%}{%- render 'poedagar-page-meta', field: 'title' -%}{%- endcapture -%}
+    {%- capture editorial_description -%}{%- render 'poedagar-page-meta', field: 'description' -%}{%- endcapture -%}
+    {%- liquid
+      assign resolved_description = page_description
+      if resolved_description == blank
+        assign resolved_description = editorial_description
+      endif
+      if resolved_description == blank
+        case request.page_type
+          when 'product'
+            assign resolved_description = product.description
+          when 'collection'
+            assign resolved_description = collection.description
+          when 'article'
+            assign resolved_description = article.excerpt_or_content
+          when 'page'
+            assign resolved_description = page.content
+        endcase
+        assign resolved_description = resolved_description | default: shop.description | strip_html | strip | truncate: 160
+      endif
+    -%}
     {%- capture seo_page_title -%}
       {%- if request.page_type == 'search' and search.terms != blank -%}
         {{ search.terms | split: ' AND ' | last | split: 'product_type:' | last }} - {{ shop.name }}
+      {%- elsif editorial_title != blank and page_title == page.title -%}
+        {{ editorial_title }}
       {%- else -%}
         {{ page_title }}{% if current_tags %}{% assign meta_tags = current_tags | join: ', ' %} &ndash; {{ 'general.meta.tags' | t: tags: meta_tags }}{% endif %}{% if current_page != 1 %} &ndash; {{ 'general.meta.page' | t: page: current_page }}{% endif %}
       {%- endif -%}
     {%- endcapture -%}
 
-    <title>{{- seo_page_title -}}</title>
+    <title>{{- seo_page_title | escape -}}</title>
 
-    {%- if page_description -%}
-      <meta name="description" content="{{ page_description | escape }}">
+    {%- if resolved_description != blank -%}
+      <meta name="description" content="{{ resolved_description | escape }}">
     {%- endif -%}
 
     <link rel="canonical" href="{{ canonical_url }}">
@@ -39,7 +62,7 @@
       <link rel="shortcut icon" href="{{ settings.favicon | img_url: '96x96' }}" type="image/png">
     {%- endif -%}
     
-    {% render 'social-meta-tags' %}
+    {% render 'social-meta-tags', seo_title: seo_page_title, seo_description: resolved_description %}
     
     {%- comment -%}Few prefech to increase performance on commonly used third-parties{%- endcomment -%}
     {%- comment -%}Consolidated CSS for better performance{%- endcomment -%}
@@ -102,7 +125,7 @@
     <link rel="stylesheet" href="{{ 'theme.css' | asset_url }}">
     <link rel="stylesheet" href="{{ 'poedagar-theme.css' | asset_url }}">
 
-    {% render 'microdata-schema' %}
+    {%- comment -%}Structured data is rendered once by poedagar-seo.{%- endcomment -%}
 
 <!-- Meta Pixel Code -->
 <script>
@@ -254,10 +277,10 @@ src="https://www.facebook.com/tr?id=725675949037093&ev=PageView&noscript=1"
   {% include 'pagefly-app-header' %}
 {%- endif -%}
 {%- comment -%} Los CSS de GemPages se inyectan automáticamente solo en páginas gem- via gem-app-header-scripts {%- endcomment -%}
-    {%- render 'poedagar-seo' -%}
+    {%- render 'poedagar-seo', seo_title: seo_page_title, seo_description: resolved_description -%}
   </head>
 
-  <body class="warehouse--v1 {% if settings.animation_image_zoom %}features--animate-zoom{% endif%} template-{{ request.page_type | handle }} {% if request.page_type contains '/' %}template-{{ request.page_type | split: '/' | last | handle }}{% endif %}" data-instant-intensity="viewport" class=\"{% if hide_chrome %}no-chrome{% endif %}\">
+  <body class="warehouse--v1 {% if hide_chrome %}no-chrome{% endif %} {% if settings.animation_image_zoom %}features--animate-zoom{% endif%} template-{{ request.page_type | handle }} {% if request.page_type contains '/' %}template-{{ request.page_type | split: '/' | last | handle }}{% endif %}" data-instant-intensity="viewport">
     <a href="#main" class="visually-hidden skip-to-content">{{ 'general.accessibility.skip_to_content' | t }}</a>
     <span class="loading-bar"></span>
 
@@ -278,6 +301,7 @@ src="https://www.facebook.com/tr?id=725675949037093&ev=PageView&noscript=1"
       {% section 'static-newsletter' %}
     {%- endif -%}
 
+    {% unless hide_chrome %}{% render 'poedagar-resource-links' %}{% endunless %}
     {% section 'text-with-icons' %}
     {% unless hide_chrome %}{% section 'footer' %}{% endunless %}
 
@@ -384,7 +408,7 @@ src="https://www.facebook.com/tr?id=725675949037093&ev=PageView&noscript=1"
 
 
 
-<a href="https://wa.me/573146961737?text=Quiero%20m%C3%A1s%20info%20de%20los%20productos%20Poedagar" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos en WhatsApp">
+<a href="https://wa.me/573146961737?text=Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20los%20relojes%20POEDAGAR" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos en WhatsApp">
   <i class="fab fa-whatsapp"></i>
 </a>
 <style>

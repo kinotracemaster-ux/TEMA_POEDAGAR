@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "poedagar-editorial",
+      "settings": {
+        "intro": "<p>Poedagar Colombia Oficial atiende compras mayoristas de Poedagar para emprendedores, relojerías y distribuidores en Colombia. Consulta un surtido para tu público y confirma las condiciones de tu pedido.</p>",
+        "cta_label": "Consultar compra mayorista",
+        "cta_url": "https://wa.me/573146961737?text=Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20la%20compra%20mayorista%20de%20POEDAGAR"
+      },
+      "blocks": {
+        "content_0": {
+          "type": "content",
+          "settings": {
+            "heading": "Elige un surtido según tu cliente",
+            "body": "<p>Una relojería con clientes habituales puede necesitar variedad y reposición frecuente. Un emprendimiento digital puede comenzar con una selección acotada y contenido detallado de cada reloj. Para regalos, considera el gusto del destinatario, la presentación y el presupuesto.</p><p>Compara tamaños de caja, colores de esfera, tipo de correa y funciones. Dos relojes de apariencia similar pueden tener materiales o prestaciones diferentes. Identifica siempre la referencia y la variante solicitadas.</p>"
+          }
+        },
+        "content_1": {
+          "type": "content",
+          "settings": {
+            "heading": "Qué incluir en tu solicitud mayorista",
+            "body": "<ul><li>Nombre del negocio y ciudad de destino.</li><li>Canal de venta: tienda, redes o comercio electrónico.</li><li>Referencias, colores y cantidades aproximadas.</li><li>Presupuesto y fecha en la que necesitas el pedido.</li><li>Necesidad de reposición, material comercial o información de posventa.</li></ul><p>Con estos datos el equipo puede orientarte sobre existencias y condiciones vigentes. Confirma si los precios son unitarios o de catálogo, qué descuento corresponde y cuál es el total final con transporte.</p>"
+          }
+        },
+        "content_2": {
+          "type": "content",
+          "settings": {
+            "heading": "Compra con información comercial completa",
+            "body": "<p>Antes de pagar, solicita confirmación escrita de las referencias, cantidades, valor total, pago, entrega y garantía aplicable. Conserva la cotización y el comprobante para facilitar el seguimiento.</p><p>Los precios, descuentos y mínimos pueden cambiar. La cotización confirmada para tu pedido es la referencia comercial; una promoción anterior o una captura compartida por terceros puede estar desactualizada.</p>"
+          }
+        },
+        "content_3": {
+          "type": "content",
+          "settings": {
+            "heading": "Dropshipping y reposición",
+            "body": "<p>Si trabajas con dropshipping, consulta primero si la operación está disponible para tu caso y sus condiciones. Verifica quién confirma inventario, quién despacha, qué información recibe el cliente y cómo se atienden cambios y garantías.</p><p>Para reposición, registra qué referencias y colores tienen rotación. Coordina disponibilidad antes de anunciar entregas o cobrar modelos que aún no tienes. Vender con información actualizada ayuda a cumplir lo acordado con tu cliente.</p>"
+          }
+        },
+        "faq_0": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Hay precios especiales para negocios?",
+            "answer": "<p>Puedes solicitar condiciones mayoristas. El descuento, el mínimo y la disponibilidad se confirman con el equipo comercial para cada pedido.</p>"
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿El precio de la tienda es el precio mayorista?",
+            "answer": "<p>No debes asumirlo. La tienda muestra precios de venta publicados; solicita una cotización mayorista según cantidades y condiciones vigentes.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Comprar al por mayor me convierte en distribuidor exclusivo?",
+            "answer": "<p>No. Comprar para revender no concede exclusividad territorial ni representación oficial. Cualquier autorización debe acordarse expresamente con Poedagar Colombia Oficial.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_0",
+        "content_1",
+        "content_2",
+        "content_3",
+        "faq_0",
+        "faq_1",
+        "faq_2"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
